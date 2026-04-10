@@ -1,0 +1,1 @@
+# ejercicic-2026-GSMa
